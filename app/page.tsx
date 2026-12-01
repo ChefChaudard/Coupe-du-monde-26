@@ -76,7 +76,7 @@ export default async function Home() {
           <div className="mt-4 flex flex-wrap gap-3">
               <Link
                 href="/groupes/mobile"
-                className="rounded-full bg-slate-900 px-6 py-3 font-semibold text-white shadow-sm transition hover:bg-slate-800"
+                className="rounded-full bg-blue-700 px-6 py-3 font-semibold text-white shadow-sm transition hover:bg-blue-800"
               >
                 LDC 26-27
               </Link>
